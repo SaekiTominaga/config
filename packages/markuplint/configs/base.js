@@ -108,16 +108,20 @@ export default {
 		/* Accessibility */
 		'aria-prop-requires-role': true, // ✅ preset.a11y
 		'element-supports-aria-prop': true, // ✅ preset.a11y
+		'heading-levels-match-aria': true, // ✅ preset.a11y
 		'label-has-control': true, // ✅ preset.a11y
 		'no-abstract-role': true, // ✅ preset.a11y
 		'no-aria-hidden-on-hidden-until-found': true, // ✅ preset.a11y
 		'no-aria-on-presentational-children': true, // ✅ preset.a11y
 		'no-aria-on-unsupported-element': true, // ✅ preset.a11y
+		'no-aria-owns-on-presentational-children': true, // ✅ preset.a11y
+		'no-circular-aria-owns': true, // ✅ preset.a11y
 		'no-consecutive-br': true, // ✅ preset.a11y
 		'no-contradictory-aria-prop': true, // ✅ preset.a11y
 		'no-default-aria-value': true, // ✅ preset.a11y
 		'no-deprecated-aria-prop': true, // ✅ preset.a11y
 		'no-deprecated-role': true, // ✅ preset.a11y
+		'no-duplicate-aria-owns': true, // ✅ preset.a11y
 		'no-duplicate-h1': true, // ✅ preset.a11y
 		'no-focusable-in-aria-hidden': true, // ✅ preset.a11y
 		'no-invalid-aria-prop-value': true, // ✅ preset.a11y

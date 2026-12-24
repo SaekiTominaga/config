@@ -26,12 +26,12 @@
 		"test": "node __tests__/index.test.ts"
 	},
 	"devDependencies": {
-		"stylelint": "18.0.0",
-		"stylelint-attribute-case-sensitivity": "3.1.4",
+		"stylelint": "18.2.0",
+		"stylelint-attribute-case-sensitivity": "3.1.5",
 		"stylelint-config-concentric-order": "5.5.0",
-		"stylelint-config-standard": "41.0.0",
+		"stylelint-config-standard": "41.1.0",
 		"stylelint-no-default-viewport": "2.0.4",
-		"stylelint-plugin-defensive-css": "2.10.0",
+		"stylelint-plugin-defensive-css": "2.10.1",
 		"stylelint-root-colors": "3.0.4"
 	},
 	"peerDependencies": {

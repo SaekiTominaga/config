@@ -27,6 +27,7 @@
 
 /* property-disallowed-list */
 .property-disallowed-list {
+	flex: 1;
 	white-space-collapse: preserve;
 }
 

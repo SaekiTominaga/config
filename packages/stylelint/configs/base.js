@@ -1,9 +1,8 @@
-/** @type {readonly (string | RegExp)[]} */
+/** @type {readonly string[]} */
 const disallowedShothands = [
 	'animation',
 	'background',
 	'caret',
-	'flex',
 	'flex-flow',
 	'font',
 	'list-style',
@@ -138,10 +137,12 @@ export default {
 		// media-feature-name-value-allowed-list
 		// property-allowed-list
 		'property-disallowed-list': [
-			disallowedShothands,
-			{
-				message: (property) => `Disallowed property \`${property}\`. Use longhand properties instead`,
-			},
+			...disallowedShothands,
+
+			/* Authors are encouraged to control flexibility using the `flex` shorthand <https://drafts.csswg.org/css-flexbox/#flex-components> */
+			'flex-grow',
+			'flex-shrink',
+			'flex-basis',
 		],
 		// ✅ property-no-vendor-prefix
 		// rule-nesting-at-rule-required-list

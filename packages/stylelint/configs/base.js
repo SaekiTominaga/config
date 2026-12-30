@@ -299,6 +299,7 @@ export default {
 		 * [plugin] stylelint-plugin-defensive-css
 		 */
 		'defensive-css/require-flex-wrap': true,
+		'defensive-css/require-grid-minmax': true,
 
 		/**
 		 * [plugin] stylelint-attribute-case-sensitivity

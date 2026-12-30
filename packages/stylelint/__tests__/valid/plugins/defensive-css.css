@@ -1,9 +1,10 @@
-.flex-wrap {
+/* require-flex-wrap */
+.require-flex-wrap {
 	display: block flex;
 	flex-wrap: wrap;
 }
 
-.flex-nowrap {
-	display: block flex;
-	flex-wrap: nowrap;
+/* require-grid-minmax */
+.require-grid-minmax {
+	grid-template-columns: minmax(0, 1fr);
 }

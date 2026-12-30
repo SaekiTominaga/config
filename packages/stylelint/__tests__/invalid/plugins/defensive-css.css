@@ -1,3 +1,9 @@
-.flex {
+/* require-flex-wrap */
+.require-flex-wrap {
 	display: block flex;
+}
+
+/* require-grid-minmax */
+.require-grid-minmax {
+	grid-template-columns: 1fr;
 }

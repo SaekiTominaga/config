@@ -28,6 +28,7 @@
 /* property-disallowed-list */
 .property-disallowed-list {
 	flex: 1;
+	grid: auto / auto;
 	white-space-collapse: preserve;
 }
 

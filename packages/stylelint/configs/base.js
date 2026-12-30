@@ -143,6 +143,9 @@ export default {
 			'flex-grow',
 			'flex-shrink',
 			'flex-basis',
+
+			/* Unless authors want those to cascade in separately, it is therefore recommended to use `grid` instead of `grid-template` <https://drafts.csswg.org/css-grid/#explicit-grid-shorthand> */
+			'grid-template',
 		],
 		// ✅ property-no-vendor-prefix
 		// rule-nesting-at-rule-required-list

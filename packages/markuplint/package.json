@@ -26,9 +26,9 @@
 		"test": "node __tests__/index.test.ts"
 	},
 	"devDependencies": {
-		"markuplint": "5.9.0"
+		"markuplint": "5.12.0"
 	},
 	"peerDependencies": {
-		"markuplint": "^5.8.0"
+		"markuplint": "^5.12.0"
 	}
 }

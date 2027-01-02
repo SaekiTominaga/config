@@ -9,6 +9,7 @@ export default {
 		'no-malformed-character-reference': true,
 		'no-orphaned-end-tag': true, // ✅ preset.html-standard
 		'no-stray-head-or-body-tag': true, // ✅ preset.html-standard
+		'no-stray-start-tag-or-doctype': true, // ✅ preset.html-standard
 		'no-unclosed-element-at-eof': true, // ✅ preset.html-standard
 		'no-unescaped-char': true,
 		'valid-importmap': true, // ✅ preset.html-standard
